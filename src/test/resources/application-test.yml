@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: rabbitmq-test-demo
+
+logging:
+  level:
+    org.springframework.amqp.rabbit.connection: INFO
+    org.springframework.amqp.rabbit.listener: INFO
